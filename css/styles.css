@@ -1,3 +1,18 @@
+.color-red-100 { background-color: #FFEBEE;}
+
+body {
+    margin: auto;
+    width: 80%;
+    text-align: center;
+}
+
+.text-wrapped {
+    margin:auto;
+    width: 500px;
+    text-wrap-mode: wrap;
+    text-wrap-style: balance;
+}
+
 .text-centered {
     text-align: center;
 }
