@@ -1,27 +1,169 @@
-.color-red-100 { background-color: #FFEBEE;}
+/* http://meyerweb.com/eric/tools/css/reset/ */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/* ------------------------------------------------------------------------ */
+
+@font-face {
+    font-family: Twiggy-regular;
+    src: url(../fnt/Twiggy-Regular.otf);
+}
+@font-face {
+    font-family: Opsilon-Regular;
+    src: url(../fnt/opsilon.regular.ttf);
+}
+@font-face {
+    font-family: Opsilon-Italic;
+    src: url(../fnt/opsilon.italic.ttf);
+}
+
 
 body {
-    margin: auto;
-    width: 80%;
-    text-align: center;
+    line-height: 1;
+    font-size: 16px;
+    background-color:floralwhite;
+    font-family: "Roboto-Regular", sans-serif, serif;
 }
 
 h1 {
-    font-size: 40px;
+    margin-bottom: 1rem;
+    font-size: 4rem;
     font-weight: 700;
 }
 
-.text-wrapped {
-    margin:auto;
-    width: 500px;
-    text-wrap-mode: wrap;
-    text-wrap-style: balance;
+nav {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    filter: drop-shadow(2px 2px 10px #222222);
+    background-color:antiquewhite;
+    border-bottom: 1px solid black;
+    border-radius: 1rem;
+    height: 40px;
 }
 
-.text-centered {
-    text-align: center;
+nav a {
+    color:firebrick;
+    font-size: 20px;
+    margin-right: 16rem;
+    padding-left: 5px;
+    padding-right: 5px;
+    text-decoration: underline;
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+    border-radius: 7px;
 }
 
-.small-font-size {
-    font-size: small;
+nav header {
+    margin-right: auto;
+    margin-left: 16rem;
+    font-weight: 700;
+}
+
+main section {
+    margin-left: 15rem;
+    padding-left: 1rem;
+    margin-right: 15rem;
+    padding-right: 1rem;
+    margin-top: 3rem;
+    padding-top: 1rem;
+    margin-bottom: 3rem;
+    padding-bottom: 1rem;
+
+
+}
+
+section.hero-section {
+    background-color:antiquewhite;
+    border-radius: 1rem;
+    gap: 1rem;
+}
+
+section.hero-section article {
+    color: #3E2723;
+    font-weight: 100;
+    font-family: Opsilon-Regular;
+    letter-spacing: 6px;
+    word-spacing: 8px;
+    font-size: 2rem;
+    flex: 1, 1, 50%;
+}
+
+section.hero-section article h1 {
+    filter: drop-shadow(2px 2px 1px #6D4C41);
+}
+
+section.hero-section article p {
+    filter: drop-shadow(1px 1px 1px #6D4C41);
+}
+
+section.hero-section article p a {
+    color: #6D4C41;
+    font-family: Opsilon-Italic;
+    text-decoration: underline;
+}
+
+section.hero-section img {
+    filter: drop-shadow(5px 5px 5px #222222);
+    width: 50%;
+    flex: 1, 1, 50%;
+    border-radius: 4rem;
+    border-top-right-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+}
+
+.flex {
+    display: flex;
+}
+
+.justify-con-center {
+    justify-content: center;
+}
+
+.justify-con-end {
+    justify-content: end;
+}
+
+.justify-con-between {
+    justify-content: space-between;
+}
+
+.align-items-center {
+    align-items: center;
 }
